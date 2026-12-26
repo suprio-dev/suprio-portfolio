@@ -124,3 +124,10 @@
     animation: none;
   }
 }
+
+.orbit { animation: spin var(--time) linear infinite; }
+.orbit-icon { animation: spin var(--time) linear infinite reverse; }
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit, .orbit-icon { animation: none; }
+}

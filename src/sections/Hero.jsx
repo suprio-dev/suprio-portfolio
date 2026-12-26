@@ -1,6 +1,8 @@
 import { MapPin } from 'lucide-react'
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion } from 'motion/react'
 import BranchGraph from '../components/hero/BranchGraph.jsx'
+import ScrambleText from '../components/hero/ScrambleText.jsx'
+import Typewriter from '../components/hero/Typewriter.jsx'
 import Button from '../components/ui/Button.jsx'
 import SocialLinks from '../components/ui/SocialLinks.jsx'
 import { profile } from '../data/profile.js'
@@ -24,17 +26,20 @@ export default function Hero() {
       <motion.div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: spotlight }} />
 
       <div className="container-page relative grid items-center gap-12 lg:grid-cols-[1.2fr_1fr]">
-        <motion.div variants={stagger} initial="hidden" animate="visible">
+        <motion.div className="min-w-0" variants={stagger} initial="hidden" animate="visible">
           <motion.p variants={fadeUp} className="flex items-center gap-2 text-sm text-muted">
             <MapPin className="size-4" aria-hidden="true" />
             {profile.location}
           </motion.p>
-          <motion.h1 variants={fadeUp} className="name-shine mt-4 text-5xl leading-none font-bold sm:text-7xl">
-            {profile.name}
+          <motion.h1 variants={fadeUp} className="name-shine mt-4 min-h-[2em] text-5xl leading-none font-bold sm:text-7xl">
+            <ScrambleText text={profile.name} />
           </motion.h1>
           <motion.p variants={fadeUp} className="mt-5 text-lg font-semibold text-violet">
             {profile.role}
           </motion.p>
+          <motion.div variants={fadeUp}>
+            <Typewriter />
+          </motion.div>
           <motion.p variants={fadeUp} className="mt-4 max-w-xl leading-relaxed text-muted">
             {profile.intro}
           </motion.p>
