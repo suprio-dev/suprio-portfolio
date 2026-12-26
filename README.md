@@ -1,16 +1,64 @@
-# React + Vite
+# Suprio Adhikary | Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+My personal portfolio, built to showcase my projects, tech stack and open source journey.
 
-Currently, two official plugins are available:
+**🔗 Live:** [View Portfolio](https://suprio-portfolio.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- Animated Git branch graph in the hero section
+- Interactive background with particles, shooting stars and click bursts
+- Scroll-driven open source timeline
+- Featured project showcase with expandable feature lists
+- Scroll progress bar and active section highlighting
+- Responsive layout with a mobile menu
+- Reduced-motion support
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Built With
 
-## Expanding the Oxlint configuration
+- React + Vite
+- JavaScript
+- Tailwind CSS
+- Motion (Framer Motion)
+- Lucide React and React Icons
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/suprio-dev/suprio-portfolio.git
+cd suprio-portfolio
+npm install
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+## 📁 Project Structure
+
+```text
+src/
+├── assets/       # Images
+├── components/   # Reusable UI, layout, hero and project components
+├── data/         # Profile, projects, tech stack and open source content
+├── hooks/        # Custom React hooks
+├── sections/     # Page sections
+├── styles/       # Global styles and animations
+└── utils/        # Shared animation settings
+```
+
+## ✏️ Updating Content
+
+All content lives in `src/data/`. To add a project, add a new entry in `projects.js`.
+
+## 📌 Featured Projects
+
+- **EventSphere:** frontend for event discovery and registration
+- **Zippy Store:** e-commerce web app using the DummyJSON API
+
+Screenshots and project links will be added soon.
+
+## 📫 Contact
+
+- [GitHub](https://github.com/suprio-dev)
+- [LinkedIn](https://www.linkedin.com/in/suprio-adhikary-7a0a263b/)
+- [Email](mailto:suprioadhikary802@gmail.com)
