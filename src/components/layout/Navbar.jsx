@@ -20,9 +20,13 @@ export default function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-line/60 bg-bg/85 backdrop-blur">
       <nav aria-label="Main" className="container-page flex h-16 items-center justify-between">
-        <a href="#home" aria-label="Back to top" className="font-display text-xl font-bold">
-          SA<span className="text-blue">.</span>
-        </a>
+        <a href="#home" aria-label="Back to top" className="font-mono text-base font-bold">
+  <span className="text-blue">suprio</span>
+  <span className="text-muted">@</span>
+  <span className="text-violet">dev</span>
+  <span className="text-muted">:~$</span>
+  <span className="animate-pulse">_</span>
+</a>
 
         <ul className="hidden gap-7 md:flex">
           {navigation.map(({ id, label }) => (
