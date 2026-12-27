@@ -1,6 +1,6 @@
 import { MapPin } from 'lucide-react'
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion } from 'motion/react'
-import BranchGraph from '../components/hero/BranchGraph.jsx'
+import IdCard from '../components/hero/IdCard.jsx'
 import ScrambleText from '../components/hero/ScrambleText.jsx'
 import Typewriter from '../components/hero/Typewriter.jsx'
 import Button from '../components/ui/Button.jsx'
@@ -50,7 +50,7 @@ export default function Hero() {
           </motion.div>
         </motion.div>
 
-        <BranchGraph />
+       <IdCard />
       </div>
     </section>
   )

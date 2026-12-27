@@ -6,23 +6,15 @@ const styles = {
 }
 
 export default function Button({ href, variant = 'primary', children }) {
-  const base =
-    'inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition-colors'
-
-  if (!href) {
-    return (
-      <span className={`${base} border border-dashed border-line text-muted`}>
-        {children} (coming soon)
-      </span>
-    )
-  }
+  // No link yet, so show nothing
+  if (!href) return null
 
   const external = href.startsWith('http')
 
   return (
     <motion.a
       href={href}
-      className={`${base} ${styles[variant]}`}
+      className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 text-sm font-semibold transition-colors ${styles[variant]}`}
       target={external ? '_blank' : undefined}
       rel={external ? 'noreferrer' : undefined}
       whileHover={{ y: -2 }}

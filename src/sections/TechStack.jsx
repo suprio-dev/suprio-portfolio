@@ -1,47 +1,36 @@
-import { motion } from "motion/react";
-import Reveal from "../components/ui/Reveal.jsx";
-import SectionHeading from "../components/ui/SectionHeading.jsx";
-import { techStack } from "../data/techStack.js";
-import TechSphere from '../components/ui/TechSphere.jsx'
+import { motion } from 'motion/react'
+import SectionHeading from '../components/ui/SectionHeading.jsx'
+import { techStack } from '../data/techStack.js'
+
+const pop = {
+  hidden: { opacity: 0, scale: 0.4, y: 30 },
+  visible: { opacity: 1, scale: 1, y: 0, transition: { type: 'spring', stiffness: 220, damping: 14 } },
+}
 
 export default function TechStack() {
   return (
     <section id="stack" className="border-t border-line py-24">
       <div className="container-page">
-        <SectionHeading
-          title="Tech stack"
-          description="The tools I build with, and what I’m learning next."
-        />
-        <TechSphere />
-        <div className="divide-y divide-line">
+        <SectionHeading title="Tech stack" description="The tools I build with, and what I’m learning next." />
+        <div className="space-y-10">
           {techStack.map(({ title, note, items }) => (
-            <Reveal
-              key={title}
-              className="grid gap-4 py-7 md:grid-cols-[14rem_1fr]"
-            >
-              <div>
-                <h3 className="text-lg font-semibold">{title}</h3>
-                {note && <p className="mt-1 text-sm text-violet">{note}</p>}
-              </div>
-              <ul className="flex flex-wrap gap-3">
-                {items.map(({ name, icon: Icon }) => (
-                  <motion.li
-                    key={name}
-                    whileHover={{ y: -4 }}
-                    className="group flex items-center gap-2.5 rounded-lg border border-line bg-surface px-4 py-3 text-sm font-medium transition-colors hover:border-blue"
-                  >
-                    <Icon
-                      className="size-5 text-muted transition-colors group-hover:text-blue"
-                      aria-hidden="true"
-                    />
+            <div key={title}>
+              <h3 className="text-lg font-semibold">{title}{note && <span className="ml-3 text-sm text-violet">{note}</span>}</h3>
+              <motion.ul className="mt-4 flex flex-wrap gap-4" initial="hidden" whileInView="visible" viewport={{ once: true }} transition={{ staggerChildren: 0.07 }}>
+                {items.map(({ name, icon: Icon, color }, i) => (
+                  <motion.li key={name} variants={pop} whileHover={{ scale: 1.1, rotate: -3 }} style={{ '--c': color }}
+                    className="flex items-center gap-3 rounded-2xl border border-(--c)/40 bg-(--c)/10 px-5 py-3 font-medium transition-shadow hover:shadow-[0_0_28px_var(--c)]">
+                    <span className="float-icon" style={{ animationDelay: `${i * -0.4}s` }}>
+                      <Icon className="size-6 text-(--c)" aria-hidden="true" />
+                    </span>
                     {name}
                   </motion.li>
                 ))}
-              </ul>
-            </Reveal>
+              </motion.ul>
+            </div>
           ))}
         </div>
       </div>
     </section>
-  );
+  )
 }

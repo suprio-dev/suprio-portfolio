@@ -1,10 +1,12 @@
 import { useEffect, useRef } from 'react'
 
+const colors = ['95,160,78', '59,130,246', '255,255,255']
+
 const newStar = () => ({
   x: Math.random() * 2 - 1,
   y: Math.random() * 2 - 1,
   z: Math.random() * 0.9 + 0.1,
-  hue: 190 + Math.random() * 80,
+  color: colors[Math.floor(Math.random() * colors.length)],
 })
 
 export default function Background() {
@@ -28,7 +30,7 @@ export default function Background() {
         star.z -= speed
         if (star.z <= 0.05) Object.assign(star, newStar(), { z: 1 })
         const at = (z) => [width / 2 + (star.x / z) * width * 0.3, height / 2 + (star.y / z) * height * 0.3]
-        ctx.strokeStyle = `hsla(${star.hue}, 100%, 72%, ${1 - star.z})`
+        ctx.strokeStyle = `rgba(${star.color},${1 - star.z})`
         ctx.lineWidth = (1 - star.z) * 2.5
         ctx.lineCap = 'round'
         ctx.beginPath()

@@ -20,7 +20,7 @@ export default function OpenSource() {
         <div ref={ref} className="relative">
           <div aria-hidden="true" className="absolute inset-y-0 left-5 w-1 -translate-x-1/2 rounded bg-line md:left-1/2">
             <motion.div
-              className="h-full w-full origin-top rounded bg-linear-to-b from-blue via-violet to-blue shadow-[0_0_20px_4px_rgb(155_123_255/0.6)]"
+              className="h-full w-full origin-top rounded bg-linear-to-b from-blue via-violet to-blue shadow-[0_0_20px_4px_rgb(95_160_78/0.6)]"
               style={{ scaleY: reduce ? 1 : progress }}
             />
             {!reduce && (
@@ -37,7 +37,7 @@ export default function OpenSource() {
                     aria-hidden="true"
                     className="absolute top-6 left-0 z-10 grid size-10 place-items-center rounded-full border-2 bg-bg md:left-[calc(50%-1.25rem)]"
                     initial={{ scale: 0.7, borderColor: '#262c3a', color: '#9aa1b2' }}
-                    whileInView={{ scale: 1.2, borderColor: '#9b7bff', color: '#eceef4' }}
+                    whileInView={{ scale: 1.2, borderColor: '#5fa04e', color: '#eceef4' }}
                     viewport={{ margin: '0px 0px -35% 0px' }}
                   >
                     <GitPullRequest className="size-5" />
@@ -54,7 +54,7 @@ export default function OpenSource() {
                     <p className="font-display text-4xl font-bold text-violet">{short}</p>
                     <h3 className="mt-2 text-lg font-semibold">{name}</h3>
                     {status && <p className="mt-2 text-sm text-blue">{status}</p>}
-                    {links.length > 0 ? (
+                    {links.length > 0 && (
                       <ul className="mt-4 flex flex-wrap gap-4">
                         {links.map(({ label, url }) => (
                           <li key={url}>
@@ -65,8 +65,6 @@ export default function OpenSource() {
                           </li>
                         ))}
                       </ul>
-                    ) : (
-                      <p className="mt-4 text-sm text-muted">Contribution links coming soon.</p>
                     )}
                   </motion.div>
                 </li>
