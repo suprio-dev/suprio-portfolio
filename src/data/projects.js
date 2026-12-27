@@ -1,19 +1,20 @@
-import eventsphere from '../assets/images/eventsphere.svg'
+import eventsphere from '../assets/images/eventsphere.jpeg'
 
-// Add your links between the quotes. Empty links show as "coming soon".
 export const projects = [
   {
     id: 'eventsphere',
     name: 'EventSphere',
-    type: 'Frontend project',
+    type: 'Frontend for a full-stack event platform',
     description:
-      'An event discovery and registration interface inspired by platforms like Luma.',
+      'The frontend of an event platform inspired by Luma and District, designed to help people discover events, host their own, register and manage bookings.',
     highlights: [
-      'Designed for discovering upcoming events',
-      'Event detail views',
-      'Event registration experience (frontend only)',
+      'Explore events and view their details',
+      'Event registration and join flows',
+      'Host event interface',
+      'Booking management screens',
+      'Sign-in and payment interfaces',
     ],
-    stack: ['React', 'Vite', 'JavaScript', 'Tailwind CSS', 'shadcn/ui', 'Lucide React', 'React Router'],
+    stack: ['React', 'Vite', 'JavaScript', 'Tailwind CSS', 'Redux Toolkit', 'React Router', 'shadcn/ui', 'Lucide React'],
     image: eventsphere,
     repoUrl: '',
     liveUrl: '',

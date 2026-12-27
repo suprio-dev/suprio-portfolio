@@ -1,4 +1,5 @@
 import { motion, useMotionValue, useReducedMotion, useTransform } from 'motion/react'
+import me from '../../assets/images/me.jpeg'
 import { profile } from '../../data/profile.js'
 
 export default function IdCard() {
@@ -20,11 +21,16 @@ export default function IdCard() {
         dragElastic={0.5}
         style={{ x, rotate }}
         whileHover={{ scale: 1.04 }}
-        className="rounded-3xl bg-linear-to-br from-blue via-violet to-white p-0.5 shadow-[0_20px_60px_rgb(76_125_255/0.45)] pointer-fine:cursor-grab"
+        className="rounded-3xl bg-linear-to-br from-blue via-violet to-white p-0.5 shadow-[0_20px_60px_rgb(95_160_78/0.4)] pointer-fine:cursor-grab"
       >
         <div className="rounded-[calc(1.5rem-2px)] bg-surface p-6 text-center">
           <div className="mx-auto h-2 w-12 rounded-full bg-line" />
-          <div className="mx-auto mt-6 grid size-24 place-items-center rounded-full bg-linear-to-br from-blue to-violet font-display text-4xl font-bold text-bg">SA</div>
+          <img
+            src={me}
+            alt={profile.name}
+            draggable="false"
+            className="mx-auto mt-6 size-32 rounded-full border-4 border-violet object-cover"
+          />
           <p className="mt-5 font-display text-xl font-bold">{profile.name}</p>
           <p className="mt-1 text-sm text-violet">Developer & Open Source Contributor</p>
           <p className="mt-5 rounded-lg bg-bg py-2 font-mono text-xs text-blue">&lt;code /&gt; · Kolkata</p>
