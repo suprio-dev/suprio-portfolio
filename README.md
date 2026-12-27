@@ -6,7 +6,6 @@ My personal portfolio, built to showcase my projects, tech stack and open source
 
 ## ✨ Features
 
-- Animated Git branch graph in the hero section
 - Interactive background with particles, shooting stars and click bursts
 - Scroll-driven open source timeline
 - Featured project showcase with expandable feature lists
@@ -21,6 +20,7 @@ My personal portfolio, built to showcase my projects, tech stack and open source
 - Tailwind CSS
 - Motion (Framer Motion)
 - Lucide React and React Icons
+- Web3Forms
 
 ## 🚀 Run Locally
 
