@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import { useState } from "react";
 import Button from "../ui/Button.jsx";
 import TiltFrame from "./TiltFrame.jsx";
+import { FaGithub } from "react-icons/fa6";
 
 const PREVIEW_COUNT = 6;
 
@@ -72,9 +73,10 @@ export default function ProjectCard({ project, reverse }) {
         </ul>
 
         <div className="mt-7 flex flex-wrap gap-3">
-          <Button href={liveUrl}>View project</Button>
+          <Button href={liveUrl}>Live demo ↗</Button>
           <Button href={repoUrl} variant="secondary">
-            Source code
+            <FaGithub className="size-5 text-violet" aria-hidden="true" />
+            EventSphere-Frontend
           </Button>
         </div>
       </div>

@@ -16,7 +16,7 @@ export const projects = [
     ],
     stack: ['React', 'Vite', 'JavaScript', 'Tailwind CSS', 'Redux Toolkit', 'React Router', 'shadcn/ui', 'Lucide React'],
     image: eventsphere,
-    repoUrl: '',
-    liveUrl: '',
+    repoUrl: 'https://github.com/suprio-dev/EventSphere-Frontend',
+liveUrl: 'https://event-sphere-frontend-gamma.vercel.app/',
   },
 ]

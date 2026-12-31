@@ -12,6 +12,7 @@ import Hero from './sections/Hero.jsx'
 import OpenSource from './sections/OpenSource.jsx'
 import Projects from './sections/Projects.jsx'
 import TechStack from './sections/TechStack.jsx'
+import Cursor from './components/layout/Cursor.jsx'
 
 // Show the intro only once per tab, and skip it for reduced motion or section links
 const shouldBoot = () => {
@@ -40,6 +41,7 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
+      <Cursor />
       <Background />
       <ScrollProgress />
       <Navbar />

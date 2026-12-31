@@ -27,7 +27,7 @@ export default function Typewriter() {
   return (
     <p className="mt-3 min-h-14 font-mono text-lg text-blue">
       &gt; {reduce ? words[0] : word.slice(0, length)}
-      <span className="animate-pulse">▍</span>
+      <span className="type-cursor" />
     </p>
   )
 }
